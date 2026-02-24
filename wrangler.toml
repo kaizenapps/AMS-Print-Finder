@@ -1,0 +1,8 @@
+name = "ams-color-match"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ams-color-match-db"
+database_id = "" # Fill after running: npx wrangler d1 create ams-color-match-db
